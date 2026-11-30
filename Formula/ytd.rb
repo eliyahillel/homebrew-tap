@@ -1,8 +1,8 @@
 class Ytd < Formula
   desc "Native macOS app for downloading YouTube video and audio (yt-dlp front end)"
   homepage "https://github.com/eliyahillel/YTD"
-  url "https://github.com/eliyahillel/YTD/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "440e20bdac2c08fe3037490cd36980a0f443991e10d6801b46e57f9a9c4b2b98"
+  url "https://github.com/eliyahillel/YTD/archive/refs/tags/v1.0.3.tar.gz"
+  sha256 "986f1e60c5e82df3b8bcac750fc0e878e8741421afc2a6f27b63156614e33821"
   license "MIT"
 
   depends_on arch: :arm64
