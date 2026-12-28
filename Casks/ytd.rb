@@ -1,6 +1,6 @@
 cask "ytd" do
-  version "1.2.1"
-  sha256 "838fd6f60bef7c52b43297b42ea2dbc29f75da80738023c20542fb8fd50efb0a"
+  version "1.3.0"
+  sha256 "38626c1f5ea567796388611d5f786cbe03803c95d41f08cae3ecfc0be9ef4bc4"
 
   url "https://github.com/eliyahillel/YTD/releases/download/v#{version}/YTD-#{version}.zip"
   name "YTD"
